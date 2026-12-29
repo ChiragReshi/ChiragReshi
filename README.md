@@ -138,7 +138,6 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
     </td>
   </tr>
 </table>
-<img src="assets/bug-squash.svg" width="49.5%" alt="Animated QA Bug Squash arcade game" />
 
 <br /><br />
 
