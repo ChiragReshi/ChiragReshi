@@ -20,6 +20,8 @@
 
 </div>
 
+<br>
+
 I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's background in <kbd>Java microservices</kbd>. I extend and build automation frameworks for web and mobile, and I care about system design and reliability as much as finding defects.
 
 - 🏆 **Award:** Team win in the *Best Practices* category at Stryker's <kbd>SGTC Software Verification Roadshow</kbd>
@@ -124,9 +126,18 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <br />
 
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=7qjranl2icl4aj9wnjvapkz2o&redirect=true">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=7qjranl2icl4aj9wnjvapkz2o&cover_image=true&theme=default&show_offline=true&background_color=0d1117&interchange=false&profanity=true&hide_remaster=false" width="49.5%" alt="Live Spotify Now Playing" />
-</a>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=7qjranl2icl4aj9wnjvapkz2o&redirect=true">
+        <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=7qjranl2icl4aj9wnjvapkz2o&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&profanity=true&hide_remaster=false" width="100%" alt="Live Spotify Now Playing" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/bug-squash.svg" width="100%" alt="Animated QA Bug Squash arcade game" />
+    </td>
+  </tr>
+</table>
 <img src="assets/bug-squash.svg" width="49.5%" alt="Animated QA Bug Squash arcade game" />
 
 <br /><br />
