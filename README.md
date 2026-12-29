@@ -35,7 +35,7 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:bb9af7,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=BB9AF7&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Tech+Stack&animation=scaleIn" alt="Tech Stack" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=BB9AF7&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Tech+Stack&animation=fadeIn" alt="Tech Stack" />
 
 <img src="https://skillicons.dev/icons?i=java,python,cpp,cs,spring,maven,selenium,aws,gcp,jenkins,git,docker,githubactions&perline=7" alt="Tech stack icons" />
 
@@ -75,7 +75,9 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7aa2f7,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7AA2F7&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Work+Experience&animation=scaleIn" alt="Work Experience" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7AA2F7&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Work+Experience&animation=fadeIn" alt="Work Experience" />
+
+<br />
 
 <img src="assets/experience.svg" alt="Work Experience timeline at Stryker and Quark Software Inc." width="100%" />
 
@@ -94,7 +96,7 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7dcfff,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7DCFFF&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Certifications&animation=scaleIn" alt="Certifications" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7DCFFF&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Certifications&animation=fadeIn" alt="Certifications" />
 
 </div>
 
@@ -110,10 +112,10 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <br />
 
-<a href="https://open.spotify.com/">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_UID&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=7aa2f7&bar_color_cover=false" width="49%" alt="Live Spotify Now Playing" />
-</a>
+<img src="assets/music-player.svg" width="49%" alt="Animated music player" />
 <img src="assets/bug-squash.svg" width="49%" alt="Animated QA Bug Squash arcade game" />
+
+<br /><br />
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=9ECE6A&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Let%27s+Connect&animation=fadeIn" alt="Let's Connect" />
 
