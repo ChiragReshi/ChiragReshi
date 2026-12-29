@@ -87,40 +87,17 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=BB9AF7&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Education&animation=fadeIn" alt="Education" />
 
-</div>
+<br />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🎓 M.E. Computer Science</b><br />
-      <sub>Thapar Institute of Engg. &amp; Tech.</sub><br /><br />
-      <kbd>2023–2025</kbd> &nbsp; <kbd>9.2 CGPA</kbd>
-    </td>
-    <td width="50%" valign="top">
-      <b>🎓 B.E. Computer Science</b><br />
-      <sub>Model Institute of Engg. &amp; Tech.</sub><br /><br />
-      <kbd>2018–2022</kbd>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
+<img src="assets/education.svg" alt="Education: M.E. (9.2 CGPA) and B.E. (8.4 CGPA) Computer Science" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7dcfff,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7DCFFF&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Certifications&animation=fadeIn" alt="Certifications" />
 
-</div>
+<br />
 
-| | Certification | Issuer | Details |
-| :---: | :--- | :--- | :--- |
-| ☁️ | **AWS Academy Graduate** | Amazon Web Services | Cloud Foundations · <kbd>Aug 2021</kbd> |
-| 🌐 | **Architecting with Google Compute Engine** | Coursera | Specialization · <kbd>Sep 2020</kbd> |
-| 🐍 | **The Joy of Computing using Python** | <kbd>NPTEL</kbd> | Course Certificate |
-| 🖥️ | **Cloud Computing** | <kbd>NPTEL</kbd> | Course Certificate |
-| 🏅 | **Google Cloud Ready Facilitator** | Google Cloud / Qwiklabs | <kbd>30 Quests</kbd> · <kbd>15 Skill Badges</kbd> |
-
-<div align="center">
+<img src="assets/certifications.svg" alt="Certifications" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:9ece6a,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
