@@ -3,20 +3,20 @@
     .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
     .hud { font-size: 10px; fill: #8b949e; letter-spacing: 0.5px; }
-    .score { font-size: 10px; fill: #9ece6a; font-weight: 700; }
-    .status { font-size: 9.5px; fill: #7dcfff; }
+    .score { font-size: 10px; fill: #9ece6a; font-weight: 700; text-anchor: end; }
+    .status { font-size: 9px; fill: #7dcfff; text-anchor: middle; letter-spacing: 0.6px; }
   </style>
 
   <rect class="bg" x="0.5" y="0.5" width="417" height="117" rx="10"/>
 
-  <!-- Subtle arcade grid line -->
-  <line x1="16" y1="26" x2="402" y2="26" stroke="#21262d" stroke-width="1"/>
-  <text class="mono hud" x="18" y="18">BUG_SQUASH.EXE</text>
-  <text class="mono score" x="310" y="18">PASS: 100%</text>
+  <!-- Clean top HUD bar (zero overlap with ship!) -->
+  <line x1="16" y1="25" x2="402" y2="25" stroke="#21262d" stroke-width="1"/>
+  <text class="mono hud" x="18" y="17">BUG_SQUASH.EXE</text>
+  <text class="mono status" x="209" y="17">AUTO-TEST RUNNER</text>
+  <text class="mono score" x="400" y="17">PASS: 100%</text>
 
-  <!-- Target bug row (subtle floating wave) -->
+  <!-- Target bug row -->
   <g>
-    <!-- Bug 1 -->
     <g transform="translate(52, 42)">
       <animate attributeName="opacity" values="1;1;0;0;1" dur="4s" repeatCount="indefinite"/>
       <rect x="2" y="2" width="12" height="8" rx="2" fill="#f7768e"/>
@@ -25,7 +25,6 @@
       <rect x="5" y="4" width="2" height="2" fill="#0d1117"/>
       <rect x="9" y="4" width="2" height="2" fill="#0d1117"/>
     </g>
-    <!-- Bug 2 -->
     <g transform="translate(122, 42)">
       <animate attributeName="opacity" values="1;1;1;0;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
       <rect x="2" y="2" width="12" height="8" rx="2" fill="#e0af68"/>
@@ -34,7 +33,6 @@
       <rect x="5" y="4" width="2" height="2" fill="#0d1117"/>
       <rect x="9" y="4" width="2" height="2" fill="#0d1117"/>
     </g>
-    <!-- Bug 3 -->
     <g transform="translate(198, 42)">
       <animate attributeName="opacity" values="1;0;0;1;1" dur="4s" begin="1.6s" repeatCount="indefinite"/>
       <rect x="2" y="2" width="12" height="8" rx="2" fill="#bb9af7"/>
@@ -43,7 +41,6 @@
       <rect x="5" y="4" width="2" height="2" fill="#0d1117"/>
       <rect x="9" y="4" width="2" height="2" fill="#0d1117"/>
     </g>
-    <!-- Bug 4 -->
     <g transform="translate(274, 42)">
       <animate attributeName="opacity" values="1;1;0;0;1" dur="4s" begin="2.4s" repeatCount="indefinite"/>
       <rect x="2" y="2" width="12" height="8" rx="2" fill="#7dcfff"/>
@@ -52,7 +49,6 @@
       <rect x="5" y="4" width="2" height="2" fill="#0d1117"/>
       <rect x="9" y="4" width="2" height="2" fill="#0d1117"/>
     </g>
-    <!-- Bug 5 -->
     <g transform="translate(346, 42)">
       <animate attributeName="opacity" values="1;1;1;0;1" dur="4s" begin="3.1s" repeatCount="indefinite"/>
       <rect x="2" y="2" width="12" height="8" rx="2" fill="#f7768e"/>
@@ -71,12 +67,9 @@
     <animate attributeName="opacity" values="1;1;0" dur="1s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Player ship (SDET defender) -->
+  <!-- Player ship (clean unobstructed lane!) -->
   <g>
     <polygon points="0,12 10,0 20,12 14,10 10,13 6,10" fill="#7aa2f7"/>
     <animateTransform attributeName="transform" type="translate" values="50,92;196,92;344,92;196,92;50,92" dur="4s" repeatCount="indefinite"/>
   </g>
-
-  <!-- Subtle bottom status -->
-  <text class="mono status" x="18" y="109">AUTO-TEST RUNNER</text>
 </svg>

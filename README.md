@@ -47,19 +47,27 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 </div>
 
-- ❤️ **Heart Disease Prediction System** <kbd>2023</kbd> — compared ML algorithms and used the most accurate to assess heart disease risk from health parameters.
-- 🪪 **Intelligent Visitor Management System** <kbd>2021–22</kbd> — visitor registration with webcam photo passes and pre-booking.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>❤️ Heart Disease Prediction System</b> &nbsp; <kbd>2023</kbd><br /><br />
+      <sub>Compared ML algorithms and used the most accurate model to assess heart disease risk from health parameters.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>🪪 Intelligent Visitor Management System</b> &nbsp; <kbd>2021–22</kbd><br /><br />
+      <sub>Visitor registration system featuring webcam photo passes and streamlined pre-booking support.</sub>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:e0af68,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=E0AF68&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=GitHub+Activity&animation=blinking" alt="GitHub Activity" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=E0AF68&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=GitHub+Activity&animation=fadeIn" alt="GitHub Activity" />
 
-<img src="https://streak-stats.demolab.com/?user=ChiragReshi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
+<img src="https://streak-stats.demolab.com/?user=ChiragReshi&theme=tokyonight&hide_border=true&card_width=860" alt="GitHub streak" width="100%" />
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChiragReshi&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChiragReshi/ChiragReshi/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/ChiragReshi/ChiragReshi/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
@@ -79,10 +87,20 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 </div>
 
-| Degree | Institute | Year | Grade |
-|---|---|---|---|
-| M.E. Computer Science | Thapar Institute of Engineering & Technology | 2023–2025 | <kbd>9.2 CGPA</kbd> |
-| B.E. Computer Science | Model Institute of Engineering and Technology | 2018–2022 | — |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎓 M.E. Computer Science</b><br />
+      <sub>Thapar Institute of Engg. &amp; Tech.</sub><br /><br />
+      <kbd>2023–2025</kbd> &nbsp; <kbd>9.2 CGPA</kbd>
+    </td>
+    <td width="50%" valign="top">
+      <b>🎓 B.E. Computer Science</b><br />
+      <sub>Model Institute of Engg. &amp; Tech.</sub><br /><br />
+      <kbd>2018–2022</kbd>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
@@ -92,11 +110,13 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 </div>
 
-- ☁️ **AWS Academy Graduate** — AWS Academy Cloud Foundations <kbd>Amazon Web Services · Aug 2021</kbd>
-- 🌐 **Architecting with Google Compute Engine Specialization** <kbd>Coursera · Sep 2020</kbd>
-- 🐍 **The Joy of Computing using Python** <kbd>NPTEL</kbd>
-- 🖥️ **Cloud Computing** <kbd>NPTEL</kbd>
-- 🏅 **Google Cloud Ready Facilitator** — 30 Quests + 15 Skill Badges <kbd>Google Cloud / Qwiklabs</kbd>
+| | Certification | Issuer | Details |
+| :---: | :--- | :--- | :--- |
+| ☁️ | **AWS Academy Graduate** | Amazon Web Services | Cloud Foundations · <kbd>Aug 2021</kbd> |
+| 🌐 | **Architecting with Google Compute Engine** | Coursera | Specialization · <kbd>Sep 2020</kbd> |
+| 🐍 | **The Joy of Computing using Python** | <kbd>NPTEL</kbd> | Course Certificate |
+| 🖥️ | **Cloud Computing** | <kbd>NPTEL</kbd> | Course Certificate |
+| 🏅 | **Google Cloud Ready Facilitator** | Google Cloud / Qwiklabs | <kbd>30 Quests</kbd> · <kbd>15 Skill Badges</kbd> |
 
 <div align="center">
 
@@ -104,8 +124,10 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <br />
 
-<img src="assets/music-player.svg" width="49%" alt="Animated music player" />
-<img src="assets/bug-squash.svg" width="49%" alt="Animated QA Bug Squash arcade game" />
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=7qjranl2icl4aj9wnjvapkz2o&redirect=true">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=7qjranl2icl4aj9wnjvapkz2o&cover_image=true&theme=default&show_offline=true&background_color=0d1117&interchange=false&profanity=true&hide_remaster=false" width="49.5%" alt="Live Spotify Now Playing" />
+</a>
+<img src="assets/bug-squash.svg" width="49.5%" alt="Animated QA Bug Squash arcade game" />
 
 <br /><br />
 
