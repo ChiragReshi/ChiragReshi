@@ -37,17 +37,9 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=BB9AF7&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Tech+Stack&animation=fadeIn" alt="Tech Stack" />
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,cs,spring,maven,selenium,aws,gcp,jenkins,git,docker,githubactions&perline=7" alt="Tech stack icons" />
+<br />
 
-<br /><br />
-
-![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
-![JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat-square&logo=testng&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=flat-square&logo=azurefunctions&logoColor=white)
-![BDD](https://img.shields.io/badge/BDD-Gherkin-23D96C?style=flat-square)
-![Agile](https://img.shields.io/badge/Agile-Scrum-0052CC?style=flat-square&logo=jira&logoColor=white)
+<img src="assets/tech-stack.svg" alt="Animated anime ninja Tech Stack" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:9ece6a,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
