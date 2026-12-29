@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Chirag Reshi, QA Automation Engineer and SDET">
+<style>text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.role{opacity:0;animation:show 12s infinite}
+@keyframes show{0%{opacity:0;transform:translateY(10px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
+.w1{animation:drift 9s linear infinite}.w2{animation:drift 14s linear infinite reverse}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-900px)}}
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.role:first-of-type{opacity:1}}</style><defs><clipPath id="c"><rect width="900" height="240" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="900" height="240" fill="#0d1117"/>
+<path class="w1" d="M0 196 q112.5 -26 225 0 t225 0 q112.5 -26 225 0 t225 0 q112.5 -26 225 0 t225 0 q112.5 -26 225 0 t225 0 V240 H0 Z" fill="#1d4ed8" opacity=".35"/><path class="w2" d="M0 208 q112.5 -20 225 0 t225 0 q112.5 -20 225 0 t225 0 q112.5 -20 225 0 t225 0 q112.5 -20 225 0 t225 0 V240 H0 Z" fill="#14b8a6" opacity=".3"/>
+<text x="450" y="90" text-anchor="middle" font-size="46" font-weight="700" fill="#f8fafc">Chirag Reshi<tspan class="cur" fill="#34d399">_</tspan></text><text class="role" style="animation-delay:0s" x="450" y="150" text-anchor="middle" font-size="24" fill="#7dd3fc">QA Automation Engineer</text><text class="role" style="animation-delay:3s" x="450" y="150" text-anchor="middle" font-size="24" fill="#7dd3fc">SDET · Framework Architect</text><text class="role" style="animation-delay:6s" x="450" y="150" text-anchor="middle" font-size="24" fill="#7dd3fc">Selenium · Appium · BDD</text><text class="role" style="animation-delay:9s" x="450" y="150" text-anchor="middle" font-size="24" fill="#7dd3fc">Java · Spring Boot</text></g></svg>
