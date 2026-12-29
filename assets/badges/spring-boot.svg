@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 22" width="86" height="22" role="img" aria-label="Spring Boot">
+  <defs>
+    <linearGradient id="s" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="86" height="22" rx="4"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="86" height="22" fill="#6DB33F"/>
+    <rect x="-40" y="0" width="40" height="22" fill="url(#s)">
+      <animate attributeName="x" from="-40" to="116" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="43" y="15" text-anchor="middle" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600">Spring Boot</text>
+</svg>

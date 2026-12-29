@@ -77,76 +77,7 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7AA2F7&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Work+Experience&animation=scaleIn" alt="Work Experience" />
 
-</div>
-
-<table>
-  <thead>
-    <tr>
-      <th>Period</th>
-      <th>Company</th>
-      <th>Role</th>
-      <th>Type</th>
-      <th>Key Skills</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Jun 2026 – Present</b></td>
-      <td rowspan="3"><b>Stryker</b><br/><sub>Gurugram, India</sub></td>
-      <td><b>Software Test Engineer</b><br/><sub>QA automation and framework improvements for web and mobile applications.</sub></td>
-      <td><img src="https://img.shields.io/badge/Full--time-2C9E75?style=flat-square"/></td>
-      <td>
-        <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white"/>
-        <img src="https://img.shields.io/badge/BDD-23D96C?style=flat-square&logo=cucumber&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Jun 2025 – Jun 2026</b></td>
-      <td><b>Post Graduate Engineering Trainee</b><br/><sub>Architecting automation frameworks for web & mobile. Won <b>🏆 Best Practices</b> at SGTC Software Verification Roadshow.</sub></td>
-      <td><img src="https://img.shields.io/badge/Full--time-2C9E75?style=flat-square"/></td>
-      <td>
-        <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white"/>
-        <img src="https://img.shields.io/badge/BDD-23D96C?style=flat-square&logo=cucumber&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Jul 2024 – Jun 2025</b></td>
-      <td><b>Intern – QA Automation</b><br/><sub>Built automated test suites, implemented BDD practices, and explored JMeter in Agile sprints.</sub></td>
-      <td><img src="https://img.shields.io/badge/Internship-0A66C2?style=flat-square"/></td>
-      <td>
-        <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/BDD-23D96C?style=flat-square&logo=cucumber&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Jul 2022 – Nov 2022</b></td>
-      <td rowspan="2"><b>Quark Software Inc.</b><br/><sub>Sahibzada Ajit Singh Nagar, India</sub></td>
-      <td><b>Software Development Engineer 1</b><br/><sub>Developed Java microservices, debugged backend systems, and collaborated on production features.</sub></td>
-      <td><img src="https://img.shields.io/badge/Full--time-2C9E75?style=flat-square"/></td>
-      <td>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Microservices-FF6F00?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Apr 2022 – Jun 2022</b></td>
-      <td><b>R&D Intern</b><br/><sub>Worked on Java-based research prototypes and backend systems within the R&D team.</sub></td>
-      <td><img src="https://img.shields.io/badge/Internship-0A66C2?style=flat-square"/></td>
-      <td>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Microservices-FF6F00?style=flat-square"/>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<div align="center">
+<img src="assets/experience.svg" alt="Work Experience timeline at Stryker and Quark Software Inc." width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:bb9af7,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
 
@@ -176,6 +107,13 @@ I'm a **Software Test Engineer at Stryker** in Gurugram, with a developer's back
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:9ece6a,100:0d1117&height=2&animation=fadeIn" width="100%" alt="" />
+
+<br />
+
+<a href="https://open.spotify.com/">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_UID&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=7aa2f7&bar_color_cover=false" width="49%" alt="Live Spotify Now Playing" />
+</a>
+<img src="assets/bug-squash.svg" width="49%" alt="Animated QA Bug Squash arcade game" />
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=9ECE6A&fontSize=28&fontAlign=50&fontAlignY=55&height=54&width=600&text=Let%27s+Connect&animation=fadeIn" alt="Let's Connect" />
 

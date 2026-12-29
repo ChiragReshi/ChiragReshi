@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 142" width="860" height="142" role="img" aria-label="Projects: Heart Disease Prediction System and Intelligent Visitor Management System">
+  <defs>
+    <linearGradient id="shimmerA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7768e" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#f7768e" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#f7768e" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="shimmerB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.15" />
+    </linearGradient>
+    <clipPath id="clipA"><rect x="0" y="0" width="418" height="140" rx="10" /></clipPath>
+    <clipPath id="clipB"><rect x="442" y="0" width="418" height="140" rx="10" /></clipPath>
+  </defs>
+  <style>
+    .card { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .title { font-size: 14.5px; font-weight: 600; fill: #c9d1d9; }
+    .year { font-size: 11.5px; fill: #8b949e; }
+    .desc { font-size: 12.5px; fill: #8b949e; }
+    .c1 { opacity: 0; animation: slideInLeft 0.7s ease 0.1s forwards; }
+    .c2 { opacity: 0; animation: slideInRight 0.7s ease 0.25s forwards; }
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes slideInRight {
+      from { opacity: 0; transform: translateX(10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+  </style>
+
+  <!-- Card 1 -->
+  <g class="c1">
+    <rect class="card" x="0.5" y="0.5" width="417" height="140" rx="10" />
+    <g clip-path="url(#clipA)">
+      <rect x="-180" y="0" width="180" height="3" fill="url(#shimmerA)">
+        <animate attributeName="x" from="-180" to="420" dur="3.8s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text class="sans title" x="22" y="38">Heart Disease Prediction System</text>
+    <text class="mono year" x="22" y="58">2023 · Machine Learning</text>
+    <text class="sans desc" x="22" y="88">Compared ML algorithms and used the most accurate</text>
+    <text class="sans desc" x="22" y="108">model to assess heart disease risk from health inputs.</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g class="c2">
+    <rect class="card" x="442.5" y="0.5" width="417" height="140" rx="10" />
+    <g clip-path="url(#clipB)">
+      <rect x="262" y="0" width="180" height="3" fill="url(#shimmerB)">
+        <animate attributeName="x" from="262" to="862" dur="3.8s" begin="1.4s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text class="sans title" x="464" y="38">Intelligent Visitor Management System</text>
+    <text class="mono year" x="464" y="58">2021–22 · Web Application</text>
+    <text class="sans desc" x="464" y="88">Visitor registration flow with webcam photo passes</text>
+    <text class="sans desc" x="464" y="108">and streamlined pre-booking support.</text>
+  </g>
+</svg>

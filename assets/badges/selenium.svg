@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 22" width="74" height="22" role="img" aria-label="Selenium">
+  <defs>
+    <linearGradient id="s" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="74" height="22" rx="4"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="74" height="22" fill="#43B02A"/>
+    <rect x="-36" y="0" width="36" height="22" fill="url(#s)">
+      <animate attributeName="x" from="-36" to="110" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="37" y="15" text-anchor="middle" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600">Selenium</text>
+</svg>

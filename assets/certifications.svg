@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="860" height="176" role="img" aria-label="Certifications">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 13px; font-weight: 600; fill: #c9d1d9; }
+    .sub { font-size: 12px; fill: #8b949e; }
+    .glow { animation: softGlow 3.6s ease-in-out infinite; }
+    @keyframes softGlow {
+      0%, 100% { fill-opacity: 0.35; }
+      50% { fill-opacity: 1; }
+    }
+  </style>
+
+  <rect class="bg" x="0.5" y="0.5" width="859" height="175" rx="10" />
+
+  <g transform="translate(26, 36)">
+    <circle class="glow" cx="5" cy="-4" r="3" fill="#e0af68" style="animation-delay:0s" />
+    <text class="sans" x="20" y="0"><tspan class="title">AWS Academy Graduate</tspan><tspan class="sub"> — AWS Academy Cloud Foundations (Amazon Web Services, Aug 2021)</tspan></text>
+  </g>
+  <g transform="translate(26, 68)">
+    <circle class="glow" cx="5" cy="-4" r="3" fill="#7dcfff" style="animation-delay:0.6s" />
+    <text class="sans" x="20" y="0"><tspan class="title">Architecting with Google Compute Engine</tspan><tspan class="sub"> — Specialization (Coursera, Sep 2020)</tspan></text>
+  </g>
+  <g transform="translate(26, 100)">
+    <circle class="glow" cx="5" cy="-4" r="3" fill="#9ece6a" style="animation-delay:1.2s" />
+    <text class="sans" x="20" y="0"><tspan class="title">The Joy of Computing using Python</tspan><tspan class="sub"> — NPTEL</tspan></text>
+  </g>
+  <g transform="translate(26, 132)">
+    <circle class="glow" cx="5" cy="-4" r="3" fill="#bb9af7" style="animation-delay:1.8s" />
+    <text class="sans" x="20" y="0"><tspan class="title">Cloud Computing</tspan><tspan class="sub"> — NPTEL</tspan></text>
+  </g>
+  <g transform="translate(26, 160)">
+    <circle class="glow" cx="5" cy="-4" r="3" fill="#7aa2f7" style="animation-delay:2.4s" />
+    <text class="sans" x="20" y="0"><tspan class="title">Google Cloud Ready Facilitator</tspan><tspan class="sub"> — 30 Quests + 15 Skill Badges (Google Cloud / Qwiklabs)</tspan></text>
+  </g>
+</svg>

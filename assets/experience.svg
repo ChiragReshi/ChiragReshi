@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 398" width="860" height="398" role="img" aria-label="Work Experience timeline">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .role { font-size: 13.5px; font-weight: 600; fill: #c9d1d9; }
+    .company { font-size: 12px; fill: #7aa2f7; font-weight: 500; }
+    .desc { font-size: 12px; fill: #8b949e; }
+    .date { font-size: 11.5px; fill: #8b949e; text-anchor: end; }
+    .pill { font-size: 10.5px; font-weight: 600; fill: #9ece6a; }
+    .row { opacity: 0; animation: fadeIn 0.65s ease forwards; }
+    .r1 { animation-delay: 0.15s; }
+    .r2 { animation-delay: 0.35s; }
+    .r3 { animation-delay: 0.55s; }
+    .r4 { animation-delay: 0.75s; }
+    .r5 { animation-delay: 0.95s; }
+    .rail { stroke-dasharray: 315; stroke-dashoffset: 315; animation: draw 1.4s ease forwards; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateX(6px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes draw {
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <rect class="bg" x="0.5" y="0.5" width="859" height="397" rx="10" />
+
+  <!-- Vertical timeline rail -->
+  <line class="rail" x1="176" y1="42" x2="176" y2="352" stroke="#30363d" stroke-width="2" />
+
+  <!-- Row 1 -->
+  <g class="row r1">
+    <text class="mono date" x="158" y="46">Jun 2026 – Present</text>
+    <circle cx="176" cy="42" r="5" fill="#9ece6a" />
+    <circle cx="176" cy="42" r="5" fill="none" stroke="#9ece6a" stroke-width="1.5">
+      <animate attributeName="r" from="5" to="11" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0.85" to="0" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text class="sans role" x="200" y="46">Software Test Engineer</text>
+    <text class="sans company" x="372" y="46">· Stryker (Gurugram)</text>
+    <text class="sans desc" x="200" y="66">QA automation and framework improvements for web and mobile applications.</text>
+    <text class="mono pill" x="760" y="46">Full-time</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g class="row r2">
+    <text class="mono date" x="158" y="120">Jun 2025 – Jun 2026</text>
+    <circle cx="176" cy="116" r="4.5" fill="#bb9af7" />
+    <text class="sans role" x="200" y="120">Post Graduate Engineering Trainee</text>
+    <text class="sans company" x="444" y="120">· Stryker (Gurugram)</text>
+    <text class="sans desc" x="200" y="140">Architecting web &amp; mobile automation frameworks. Won Best Practices at SGTC Roadshow.</text>
+    <text class="mono pill" x="760" y="120" style="fill:#bb9af7">Full-time</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g class="row r3">
+    <text class="mono date" x="158" y="196">Jul 2024 – Jun 2025</text>
+    <circle cx="176" cy="192" r="4.5" fill="#7dcfff" />
+    <text class="sans role" x="200" y="196">Intern – QA Automation</text>
+    <text class="sans company" x="372" y="196">· Stryker (Gurugram)</text>
+    <text class="sans desc" x="200" y="216">Built automated test suites, implemented BDD practices, and explored JMeter in Agile sprints.</text>
+    <text class="mono pill" x="760" y="196" style="fill:#7dcfff">Internship</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g class="row r4">
+    <text class="mono date" x="158" y="272">Jul 2022 – Nov 2022</text>
+    <circle cx="176" cy="268" r="4.5" fill="#e0af68" />
+    <text class="sans role" x="200" y="272">Software Development Engineer 1</text>
+    <text class="sans company" x="438" y="272">· Quark Software Inc.</text>
+    <text class="sans desc" x="200" y="292">Developed Java microservices, debugged backend systems, shipped production features.</text>
+    <text class="mono pill" x="760" y="272" style="fill:#e0af68">Full-time</text>
+  </g>
+
+  <!-- Row 5 -->
+  <g class="row r5">
+    <text class="mono date" x="158" y="348">Apr 2022 – Jun 2022</text>
+    <circle cx="176" cy="344" r="4.5" fill="#ff9e64" />
+    <text class="sans role" x="200" y="348">R&amp;D Intern</text>
+    <text class="sans company" x="292" y="348">· Quark Software Inc.</text>
+    <text class="sans desc" x="200" y="368">Worked on Java-based research prototypes and backend systems within the R&amp;D team.</text>
+    <text class="mono pill" x="760" y="348" style="fill:#ff9e64">Internship</text>
+  </g>
+</svg>

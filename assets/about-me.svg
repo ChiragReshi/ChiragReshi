@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 318" width="860" height="318" role="img" aria-label="About Chirag Reshi">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .lead { font-size: 14px; fill: #c9d1d9; }
+    .lead-hi { fill: #7aa2f7; font-weight: 600; }
+    .item { font-size: 13px; fill: #8b949e; }
+    .item-hi { fill: #c9d1d9; font-weight: 600; }
+    .label { font-size: 12px; fill: #bb9af7; }
+    .line { opacity: 0; animation: fadeUp 0.7s ease forwards; }
+    .l1 { animation-delay: 0.1s; }
+    .l2 { animation-delay: 0.25s; }
+    .l3 { animation-delay: 0.45s; }
+    .l4 { animation-delay: 0.6s; }
+    .l5 { animation-delay: 0.75s; }
+    .l6 { animation-delay: 0.9s; }
+    .l7 { animation-delay: 1.05s; }
+    .l8 { animation-delay: 1.2s; }
+    .l9 { animation-delay: 1.35s; }
+    .l10 { animation-delay: 1.5s; }
+    .dot-pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <rect class="bg" x="0.5" y="0.5" width="859" height="317" rx="10" />
+  <rect x="0.5" y="24" width="3" height="270" rx="1.5" fill="#7aa2f7" opacity="0.7" />
+
+  <g class="line l1">
+    <text class="sans lead" x="28" y="38">I'm a <tspan class="lead-hi">Software Test Engineer at Stryker</tspan> in Gurugram, with a developer's background in Java microservices.</text>
+  </g>
+  <g class="line l2">
+    <text class="sans lead" x="28" y="60">I extend and build automation frameworks for web and mobile — caring about reliability as much as finding defects.</text>
+  </g>
+
+  <line x1="28" y1="78" x2="832" y2="78" stroke="#21262d" stroke-width="1" />
+
+  <g class="line l3">
+    <circle class="dot-pulse" cx="34" cy="103" r="3" fill="#e0af68" />
+    <text class="sans item" x="48" y="107"><tspan class="item-hi">Award</tspan> — Team win in Best Practices at Stryker's SGTC Software Verification Roadshow</text>
+  </g>
+  <g class="line l4">
+    <circle class="dot-pulse" cx="34" cy="131" r="3" fill="#9ece6a" style="animation-delay:0.3s" />
+    <text class="sans item" x="48" y="135"><tspan class="item-hi">Working on</tspan> — Automation framework enhancements for web and mobile</text>
+  </g>
+  <g class="line l5">
+    <circle class="dot-pulse" cx="34" cy="159" r="3" fill="#7dcfff" style="animation-delay:0.6s" />
+    <text class="sans item" x="48" y="163"><tspan class="item-hi">Learning</tspan> — Open source by contributing to test automation tools</text>
+  </g>
+  <g class="line l6">
+    <circle class="dot-pulse" cx="34" cy="187" r="3" fill="#bb9af7" style="animation-delay:0.9s" />
+    <text class="sans item" x="48" y="191"><tspan class="item-hi">Collaborating on</tspan> — Spring Boot and QA Automation projects</text>
+  </g>
+  <g class="line l7">
+    <circle class="dot-pulse" cx="34" cy="215" r="3" fill="#7aa2f7" style="animation-delay:1.2s" />
+    <text class="sans item" x="48" y="219"><tspan class="item-hi">Exploring help with</tspan> — Machine Learning and Data Science</text>
+  </g>
+  <g class="line l8">
+    <circle class="dot-pulse" cx="34" cy="243" r="3" fill="#9ece6a" style="animation-delay:1.5s" />
+    <text class="sans item" x="48" y="247"><tspan class="item-hi">Ask me about</tspan> — Java, Cloud Computing, Selenium, Appium &amp; BDD</text>
+  </g>
+  <g class="line l9">
+    <circle class="dot-pulse" cx="34" cy="271" r="3" fill="#e0af68" style="animation-delay:1.8s" />
+    <text class="sans item" x="48" y="275"><tspan class="item-hi">Education</tspan> — M.E. Computer Science, Thapar Institute of Engineering &amp; Technology (CGPA: 9.2)</text>
+  </g>
+  <g class="line l10">
+    <text class="mono label" x="48" y="301">pronouns: he/him</text>
+  </g>
+</svg>
